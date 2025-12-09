@@ -3,7 +3,7 @@ WebGPU Ray Marching Scene
 IFT December 2025
 Alexandre HAguet
 
-Objective:
+Objective
 
 The objective of this project is to create a small 3D scene using ray marching with WebGPU.
 The scene parameters must be able to be modified in real time using a user interface, without having to recompile the shader with each change.
@@ -46,9 +46,12 @@ python -m http.server 8000
 Then open in a browser:
 http://localhost:8000
 Select the Ray Marching – Basic shader and click once on Compile.
+![How it looks like](image.png)
 
 Summary of possible interactions:
 
 -Left click held down + movement: camera rotation
 -Scroll wheel: zoom in/out
 -Live modification of the sphere and box 
+
+
